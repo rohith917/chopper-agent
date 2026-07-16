@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-void: #05070a;
+  --bg-panel: rgba(16, 21, 28, 0.55);
+  --bg-panel-2: rgba(20, 27, 36, 0.65);
+  --line: #1e2731;
+  --line-bright: #2c3b46;
+  --cyan: #3fe0c5;
+  --cyan-dim: #245c53;
+  --cyan-glow: rgba(63, 224, 197, 0.5);
+  --gold: #e8a94b;
+  --danger: #ff6b6b;
+  --text-primary: #e6edf3;
+  --text-dim: #7c8a99;
+  --text-faint: #4b5762;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-void);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection { background: var(--cyan-dim); }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
